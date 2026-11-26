@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+bin/
+.classpath
+.project
+.settings/
+.codeartsdoer/
+
+# Fabric
+run/
+src/main/generated/
+
+# OS
+.DS_Store
+Thumbs.db

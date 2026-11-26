@@ -1,0 +1,31 @@
+{
+    "schemaVersion": 1,
+    "id": "resonance",
+    "version": "${version}",
+    "name": "Resonance",
+    "description": "用声音，把地形变成工具。一套建立在原版 7 个音级上的声学工程系统 + 一个 12 群系的独立维度 + 8 个 Boss 的推进阶梯。",
+    "authors": [
+        "Resonance Team"
+    ],
+    "contact": {
+        "homepage": "https://github.com/example/resonance",
+        "sources": "https://github.com/example/resonance"
+    },
+    "license": "MIT",
+    "icon": "assets/resonance/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.example.resonance.Resonance"
+        ],
+        "client": [
+            "com.example.resonance.ResonanceClient"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.19.5",
+        "minecraft": "~26.3",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
+}

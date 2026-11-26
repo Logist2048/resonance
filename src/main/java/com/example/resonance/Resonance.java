@@ -1,0 +1,21 @@
+package com.example.resonance;
+
+import com.example.resonance.registry.ModBlocks;
+import com.example.resonance.registry.ModItems;
+import com.example.resonance.registry.ModTabs;
+import net.fabricmc.api.ModInitializer;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+public class Resonance implements ModInitializer {
+    public static final String MOD_ID = "resonance";
+    public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+
+    @Override
+    public void onInitialize() {
+        ModBlocks.register();
+        ModItems.register();
+        ModTabs.register();
+        LOGGER.info("[Resonance] 万物有声。声学系统初始化完成。");
+    }
+}
