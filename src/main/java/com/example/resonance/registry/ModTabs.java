@@ -26,6 +26,7 @@ public final class ModTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.RESONANCE_WIRE);
                         output.accept(ModItems.CRYSTAL_SHARD);
+                        output.accept(ModItems.WOODEN_HAMMER);
                     })
                     .build()
     );

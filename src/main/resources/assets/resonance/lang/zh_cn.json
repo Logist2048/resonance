@@ -1,5 +1,13 @@
 {
     "itemGroup.resonance": "共鸣",
     "block.resonance.resonance_wire": "共鸣导线",
-    "item.resonance.crystal_shard": "碎晶"
+    "item.resonance.crystal_shard": "碎晶",
+    "item.resonance.wooden_hammer": "木锤",
+    "pitch.resonance.wood": "C · 木",
+    "pitch.resonance.earth": "D · 土",
+    "pitch.resonance.stone": "E · 石",
+    "pitch.resonance.metal": "F · 金属",
+    "pitch.resonance.crystal": "G · 晶",
+    "pitch.resonance.organic": "A · 有机",
+    "pitch.resonance.void": "B · 虚空"
 }
