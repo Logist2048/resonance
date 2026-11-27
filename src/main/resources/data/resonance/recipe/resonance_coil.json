@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "C": "minecraft:copper_ingot",
+        "S": "resonance:crystal_shard"
+    },
+    "pattern": [
+        " C ",
+        "CSC",
+        " C "
+    ],
+    "result": {
+        "count": 1,
+        "id": "resonance:resonance_coil"
+    }
+}

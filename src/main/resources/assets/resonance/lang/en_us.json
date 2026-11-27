@@ -1,8 +1,12 @@
 {
     "itemGroup.resonance": "Resonance",
     "block.resonance.resonance_wire": "Resonance Wire",
+    "block.resonance.resonance_pylon": "Resonance Pylon",
+    "block.resonance.resonance_speaker": "Resonance Speaker",
+    "item.resonance.resonance_coil": "Resonance Coil",
     "item.resonance.crystal_shard": "Crystal Shard",
     "item.resonance.wooden_hammer": "Wooden Hammer",
+    "item.resonance.tuning_wrench": "Tuning Wrench",
     "pitch.resonance.wood": "C · Wood",
     "pitch.resonance.earth": "D · Earth",
     "pitch.resonance.stone": "E · Stone",

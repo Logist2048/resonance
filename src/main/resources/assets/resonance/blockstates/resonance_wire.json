@@ -1,7 +1,61 @@
 {
-    "variants": {
-        "": {
-            "model": "resonance:block/resonance_wire"
+    "multipart": [
+        {
+            "apply": {
+                "model": "resonance:block/resonance_wire_core"
+            }
+        },
+        {
+            "when": {
+                "north": "true"
+            },
+            "apply": {
+                "model": "resonance:block/resonance_wire_side"
+            }
+        },
+        {
+            "when": {
+                "south": "true"
+            },
+            "apply": {
+                "model": "resonance:block/resonance_wire_side",
+                "y": 180
+            }
+        },
+        {
+            "when": {
+                "east": "true"
+            },
+            "apply": {
+                "model": "resonance:block/resonance_wire_side",
+                "y": 90
+            }
+        },
+        {
+            "when": {
+                "west": "true"
+            },
+            "apply": {
+                "model": "resonance:block/resonance_wire_side",
+                "y": 270
+            }
+        },
+        {
+            "when": {
+                "up": "true"
+            },
+            "apply": {
+                "model": "resonance:block/resonance_wire_up"
+            }
+        },
+        {
+            "when": {
+                "down": "true"
+            },
+            "apply": {
+                "model": "resonance:block/resonance_wire_up",
+                "x": 180
+            }
         }
-    }
+    ]
 }

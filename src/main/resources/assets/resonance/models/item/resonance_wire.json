@@ -1,3 +1,6 @@
 {
-    "parent": "resonance:block/resonance_wire"
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "resonance:block/resonance_wire"
+    }
 }

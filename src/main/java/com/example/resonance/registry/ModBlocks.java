@@ -1,6 +1,9 @@
 package com.example.resonance.registry;
 
 import com.example.resonance.Resonance;
+import com.example.resonance.block.PylonBlock;
+import com.example.resonance.block.SpeakerBlock;
+import com.example.resonance.block.WireBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -16,11 +19,31 @@ import java.util.function.Function;
 public final class ModBlocks {
     public static final Block RESONANCE_WIRE = register(
             "resonance_wire",
-            key -> new Block(BlockBehaviour.Properties.of()
+            key -> new WireBlock(BlockBehaviour.Properties.of()
                     .mapColor(MapColor.COLOR_GRAY)
                     .strength(0.6f)
                     .sound(SoundType.COPPER)
                     .noOcclusion()
+                    .setId(key)
+            )
+    );
+
+    public static final Block RESONANCE_PYLON = register(
+            "resonance_pylon",
+            key -> new PylonBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_ORANGE)
+                    .strength(1.2f)
+                    .sound(SoundType.METAL)
+                    .setId(key)
+            )
+    );
+
+    public static final Block RESONANCE_SPEAKER = register(
+            "resonance_speaker",
+            key -> new SpeakerBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.WOOD)
+                    .strength(1.0f)
+                    .sound(SoundType.WOOD)
                     .setId(key)
             )
     );

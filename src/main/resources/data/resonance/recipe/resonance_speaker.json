@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "P": "#minecraft:planks",
+        "I": "resonance:resonance_coil"
+    },
+    "pattern": [
+        "PPP",
+        "PIP",
+        "PPP"
+    ],
+    "result": {
+        "count": 1,
+        "id": "resonance:resonance_speaker"
+    }
+}

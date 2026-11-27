@@ -1,0 +1,27 @@
+[
+    {
+        "block_state_provider": {
+            "type": "minecraft:rule_based",
+            "rules": [
+                {
+                    "if_true": {
+                        "type": "minecraft:matching_blocks",
+                        "blocks": "resonance:resonance_speaker"
+                    },
+                    "then": {
+                        "type": "minecraft:rotated",
+                        "state": {
+                            "type": "minecraft:simple",
+                            "state": {
+                                "id": "resonance:resonance_speaker"
+                            }
+                        },
+                        "direction": "west"
+                    }
+                }
+            ]
+        },
+        "item_damage_per_use": 0,
+        "sound": "minecraft:item.axe.strip"
+    }
+]

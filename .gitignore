@@ -23,3 +23,7 @@ src/main/generated/
 # OS
 .DS_Store
 Thumbs.db
+
+# Runtime output
+logs/
+__pycache__/

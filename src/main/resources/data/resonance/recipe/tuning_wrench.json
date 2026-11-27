@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "equipment",
+    "key": {
+        "C": "minecraft:copper_ingot",
+        "I": "resonance:resonance_coil",
+        "S": "minecraft:stick"
+    },
+    "pattern": [
+        "C C",
+        "CIC",
+        " S "
+    ],
+    "result": {
+        "count": 1,
+        "id": "resonance:tuning_wrench"
+    }
+}

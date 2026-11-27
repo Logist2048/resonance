@@ -1,0 +1,19 @@
+{
+    "variants": {
+        "facing=north": {
+            "model": "resonance:block/resonance_speaker"
+        },
+        "facing=south": {
+            "model": "resonance:block/resonance_speaker",
+            "y": 180
+        },
+        "facing=east": {
+            "model": "resonance:block/resonance_speaker",
+            "y": 90
+        },
+        "facing=west": {
+            "model": "resonance:block/resonance_speaker",
+            "y": 270
+        }
+    }
+}

@@ -25,8 +25,12 @@ public final class ModTabs {
                     .title(Component.translatable("itemGroup.resonance"))
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.RESONANCE_WIRE);
+                        output.accept(ModItems.RESONANCE_PYLON);
+                        output.accept(ModItems.RESONANCE_SPEAKER);
+                        output.accept(ModItems.RESONANCE_COIL);
                         output.accept(ModItems.CRYSTAL_SHARD);
                         output.accept(ModItems.WOODEN_HAMMER);
+                        output.accept(ModItems.TUNING_WRENCH);
                     })
                     .build()
     );

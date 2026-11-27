@@ -45,7 +45,7 @@ public class ResonanceHammerItem extends Item {
         Pitch pitch = BlockPitch.get(level.getBlockState(pos));
 
         if (level instanceof ServerLevel serverLevel) {
-            AcousticFields.get(level).strike(pos.getX(), pos.getY(), pos.getZ(), pitch, amplitude);
+            AcousticFields.strike(level, pos, pitch, amplitude);
             SoundRingEmitter.emit(serverLevel, pos, pitch, amplitude);
             level.playSound(
                     null,

@@ -1,7 +1,9 @@
 package com.example.resonance.registry;
 
 import com.example.resonance.Resonance;
+import com.example.resonance.item.DeviceBlockItem;
 import com.example.resonance.item.ResonanceHammerItem;
+import com.example.resonance.item.TuningWrenchItem;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -17,13 +19,29 @@ public final class ModItems {
             "resonance_wire",
             key -> new BlockItem(ModBlocks.RESONANCE_WIRE, new Item.Properties().setId(key))
     );
+    public static final BlockItem RESONANCE_PYLON = register(
+            "resonance_pylon",
+            key -> new DeviceBlockItem(ModBlocks.RESONANCE_PYLON, new Item.Properties().setId(key))
+    );
+    public static final BlockItem RESONANCE_SPEAKER = register(
+            "resonance_speaker",
+            key -> new DeviceBlockItem(ModBlocks.RESONANCE_SPEAKER, new Item.Properties().setId(key))
+    );
+    public static final Item RESONANCE_COIL = register(
+            "resonance_coil",
+            key -> new Item(new Item.Properties().setId(key))
+    );
     public static final Item CRYSTAL_SHARD = register(
             "crystal_shard",
             key -> new Item(new Item.Properties().setId(key))
     );
     public static final Item WOODEN_HAMMER = register(
             "wooden_hammer",
-            key -> new ResonanceHammerItem(6, 120, key)
+            key -> new ResonanceHammerItem(15, 120, key)
+    );
+    public static final Item TUNING_WRENCH = register(
+            "tuning_wrench",
+            key -> new TuningWrenchItem(180, key)
     );
 
     private ModItems() {
